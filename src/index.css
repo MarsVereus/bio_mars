@@ -1,0 +1,303 @@
+@font-face {
+    font-family: "Unbounded-Medium";
+    src: url("Fonts/Unbounded-Medium.ttf");
+}
+@font-face {
+    font-family: "Unbounded-Regular";
+    src: url("Fonts/Unbounded-Light.ttf");
+}
+@font-face {
+    font-family: "Montserrat";
+    src: url("Fonts/Montserrat-Medium.ttf");
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #050107;
+    color: white;
+    user-select: none;
+    overflow: hidden;
+    text-align: center;
+    font-family: Montserrat;
+}
+
+a, button {
+    cursor: pointer;
+}
+
+p {
+    margin: 0;
+}
+
+.root {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.message-box {
+    position: absolute;
+    right: 10px;
+    bottom: 20px;
+    display: flex;
+    width: 100%;
+    height: 50px;
+    justify-content: end;
+    z-index: 1;
+}
+
+.message {
+    max-width: 350px;
+    height: 100%;
+    background-color: #0400062f;
+    border: 2px solid #17002d;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    backdrop-filter: blur(2px);
+    transition: 0.7s ease-in-out;
+    filter: blur(10px);
+    transform: translateX(500px);
+}
+.message.active {
+    filter: none;
+    transform: translateX(0px);
+}
+
+.message-text {
+    margin: 10px;
+    margin-left: 0;
+    font-size: 14px;
+    color: #fff;
+    /* font-weight: 800; */
+    font-family: Montserrat, sans-serif;
+}
+
+.svg-message {
+    padding: 10px;
+    filter: drop-shadow(0 0 5px #30ae1062);
+}
+
+.main-block {
+    margin-top: 30px;
+    width: 430px;
+    height: 95%;
+    z-index: 1;
+}
+
+.circle {
+    position: absolute;
+    background-color: #1D003b;
+    filter: blur(200px);
+    border-radius: 50%;
+    width: 500px;
+    height: 500px;
+}
+.circle.up {
+    left: -200px;
+    top: -200px;
+}
+.circle.left {
+    left: 50px;
+    bottom: -230px;
+}
+.circle.right {
+    top: -350px;
+    right: 240px;
+}
+.circle.down {
+    right: -200px;
+    bottom: -200px;
+}
+
+.profile-card {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.pronouns {
+    color: #6A00ff;
+    padding: 3px 20px;
+    border-radius: 40px;
+    border: 2px solid #17002d;
+    background-color: #040006;
+    position: absolute;
+    transform: translate(-120px, -36px);
+    font-size: 13px;
+}
+
+.profile-image {
+    align-self: center;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 2px solid #17002d;
+    margin-bottom: 5px;
+    transform: translateY(25px);
+}
+
+.profile-main {
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #040006;
+    border: 2px solid #17002d;
+    height: 67px;
+}
+
+.click-to-copy {
+    position: absolute;
+    transform: translate(172px, -43px);
+}
+
+.username {
+    margin: 15px 50px;
+    font-family: Unbounded-Medium;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.info-block {
+    padding-bottom: 5px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 30px;
+    border: 2px solid #17002d;
+    background-color: #040006;
+}
+
+.info-header {
+    font-family: Unbounded-Regular;
+    color: #6A00ff;
+    font-size: 15px;
+    margin-top: 6px;
+    margin-bottom: 0px;
+}
+
+.info-separator {
+    margin: 5px 0;
+    width: 100%;
+    height: 2px;
+    background-color: #17002d;
+}
+
+.highlight.purple {
+    color: #6A00ff;
+}
+.highlight.orange {
+    color: #ff8d4c;
+}
+
+.info-text {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.btn-info-svg {
+    margin: 50px 3px;
+    height: 100%;
+}
+.btn-info-svg:hover > .info-svg {
+    scale: 0.9;
+    transition: 0.3s ease-in-out;
+    fill: #6a00ff;
+}
+.info-svg {
+    fill: #ffffff;
+    scale: 0.75;
+}
+
+.info-list {
+    margin-top: 5px;
+}
+
+.info-arrow {
+    padding: 5px 13px;
+    border: 2px solid #17002d;
+    background-color: #040006;
+    border-radius: 50%;
+    position: absolute;
+}
+.info-arrow svg {
+    transform: translate(2px, 1px);
+}
+.info-arrow.left svg {
+    transform: translate(-2px, 1px);
+}
+.info-arrow.left {
+    transform: translateX(-25px);
+}
+.info-arrow.right {
+    transform: translateX(405px);
+}
+
+.main-works {
+    border-radius: 30px;
+    margin: 19px 60px;
+    margin-bottom: 30px;
+    height: 200px;
+}
+.work {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+}
+.work.fraycraft {
+    background-color: #0c0705;
+    border: 2px solid #221813;
+}
+
+.montserrat {
+    font-family: Montserrat;
+    font-weight: 100;
+}
+
+.name-work {
+    display: flex;
+    font-size: 15px;
+    height: max-content;
+    width: 250px;
+    align-items: center;
+    border-radius: 30px;
+    justify-content: center;
+    transform: translateY(182px);
+    position: absolute;
+    align-self: center;
+}
+.name-work.fraycraft {
+    background-color: #0c0705;
+    border: 2px solid #221813;
+}
+
+.fraycraft-logo-img {
+    margin-top: 10px;
+    height: 35px;
+    margin: 15px 33px;
+}
+
+.fraycraft-pages-img {
+    height: 100px;
+    margin: 0 33px;
+}
+
+.click-to-view-my-works {
+    position: absolute;
+    transform: translate(450px, -140px);
+}
